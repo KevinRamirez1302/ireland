@@ -1,6 +1,6 @@
 'use client';
 import { motion } from 'framer-motion';
-import '../styles/fonts.css';
+// import '../styles/fonts.css';
 import Image from 'next/image';
 
 const containerVariants = {
@@ -20,7 +20,6 @@ const itemVariants = {
     y: 0,
     transition: {
       duration: 0.5,
-      ease: 'easeOut',
     },
   },
 };
@@ -136,7 +135,7 @@ export const Food = () => {
 
         {/* Fun Fact */}
         <motion.div
-          className="mt-16 bg-gradient-to-r from-green-900/30 to-red-900/30 rounded-2xl p-8 border border-green-700/30"
+          className="mt-16 bg-linear-to-r from-green-900/30 to-red-900/30 rounded-2xl p-8 border border-green-700/30"
           variants={itemVariants}
         >
           <div className="flex items-start space-x-4">
@@ -146,11 +145,11 @@ export const Food = () => {
                 Did you know?
               </h3>
               <p className="text-gray-300">
-                In Ireland, it's traditional to leave a mince pie and a glass of
-                Guinness (instead of milk!) for Santa Claus, and a carrot for
-                Rudolph. The Christmas dinner is typically served in the early
-                afternoon, leaving plenty of time for festive celebrations into
-                the evening.
+                In Ireland, it&apos;s traditional to leave a mince pie and a
+                glass of Guinness (instead of milk!) for Santa Claus, and a
+                carrot for Rudolph. The Christmas dinner is typically served in
+                the early afternoon, leaving plenty of time for festive
+                celebrations into the evening.
               </p>
             </div>
           </div>

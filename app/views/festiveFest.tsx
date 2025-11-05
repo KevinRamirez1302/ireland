@@ -18,7 +18,6 @@ const itemVariants = {
     y: 0,
     transition: {
       duration: 0.5,
-      ease: 'easeOut',
     },
   },
 };
@@ -38,7 +37,7 @@ export const FestiveFest = () => {
             className="text-4xl md:text-5xl christmas-font font-serif font-bold text-white mb-4"
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, ease: 'easeOut' }}
+            transition={{ duration: 0.6, ease: [0.42, 0, 0.58, 1] }}
           >
             Irish Christmas Traditions
           </motion.h1>
@@ -53,11 +52,11 @@ export const FestiveFest = () => {
             variants={itemVariants}
           >
             Discover the enchanting traditions that make Christmas in Ireland
-            truly magiToday we're diving into Christmas in Ireland, a time
-            that's about more than just gifts; it's a celebration of family,
-            hospitality, and, most importantly, the Craic. Pronounced 'crack,'
-            it means that unique atmosphere of good cheer, fun conversation, and
-            companionship that defines the Irish spirit.
+            truly magical. Today we&apos;re diving into Christmas in Ireland, a
+            time that&apos;s about more than just gifts; it&apos;s a celebration
+            of family, hospitality, and, most importantly, the Craic. Pronounced
+            &apos;crack,&apos; it means that unique atmosphere of good cheer,
+            fun conversation, and companionship that defines the Irish spirit.
           </motion.p>
         </motion.div>
 

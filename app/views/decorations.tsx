@@ -1,6 +1,6 @@
 'use client';
 import { motion } from 'framer-motion';
-import '../styles/fonts.css';
+// import '../styles/fonts.css';
 
 const containerVariants = {
   hidden: { opacity: 0 },
